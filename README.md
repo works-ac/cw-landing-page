@@ -8,7 +8,7 @@
 ![TypeScript](https://img.shields.io/badge/typescript-6-green)
 ![Vite](https://img.shields.io/badge/vite-8-green)
 
-<img src="./public/cw.jpeg" height="200" width="200" style="border-radius: 50%;display: block;margin-left: auto;margin-right: auto;"/>
+<img src="./public/cw.jpeg" height="200" width="200" style="border-radius: 50%;display: block;margin: auto;"/>
 
 **Coding Works** helps startups, teams, and learners turn ideas into scalable web products—combining modern full-stack engineering
 with practical, hands-on mentorship. This repository contains code related to Coding Works landing page available at `https://www.codingworks.in`.
